@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1060ad65-6e20-4407-bfd9-d408d1ea5ff3",
+      "name": "edima",
+      "email": "edimaevina@gmail.com",
+      "passwordHash": "$2b$10$FB.cJ6qeG1srvwS03Vh4YeK4EA0X/nvZUrt8KoiP5i9vUzkAhOGYe"
+    }
+  ],
+  "todos": [
+    {
+      "id": "5fed4bda-4a86-4ee4-8e6b-2370a6d39914",
+      "userId": "1060ad65-6e20-4407-bfd9-d408d1ea5ff3",
+      "title": "manger plus",
+      "category": "Personnel",
+      "status": "done",
+      "completed": true,
+      "createdAt": "2026-05-12T09:59:01.595Z"
+    },
+    {
+      "id": "366255f1-f417-4c19-87f4-53b4d8bb0b52",
+      "userId": "1060ad65-6e20-4407-bfd9-d408d1ea5ff3",
+      "title": "manger encore",
+      "category": "Personnel",
+      "status": "todo",
+      "completed": false,
+      "createdAt": "2026-05-12T09:58:57.915Z"
+    },
+    {
+      "id": "4e150cd5-cea2-4c28-a051-13f25efb310d",
+      "userId": "1060ad65-6e20-4407-bfd9-d408d1ea5ff3",
+      "title": "manger du pain",
+      "category": "Personnel",
+      "status": "todo",
+      "completed": false,
+      "createdAt": "2026-05-12T09:58:53.372Z"
+    },
+    {
+      "id": "40436c77-f754-46b6-93a2-e187604e162d",
+      "userId": "1060ad65-6e20-4407-bfd9-d408d1ea5ff3",
+      "title": "boire de l'eau",
+      "completed": false,
+      "status": "in_progress"
+    }
+  ]
+}

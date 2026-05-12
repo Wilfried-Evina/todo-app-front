@@ -1,0 +1,220 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(255, 221, 153, 0.55), transparent 36%),
+    radial-gradient(circle at 85% 10%, rgba(191, 219, 254, 0.8), transparent 35%),
+    linear-gradient(160deg, #fff9ef 0%, #f0f9ff 46%, #f5f3ff 100%);
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.2rem;
+}
+
+.auth-card,
+.todo-card {
+  width: min(980px, 100%);
+  background: #ffffffd9;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 35px rgba(30, 41, 59, 0.12);
+}
+
+.auth-card {
+  width: min(620px, 100%);
+  padding: 2rem;
+}
+
+.auth-form,
+.todo-form {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.auth-form {
+  flex-direction: column;
+  width: 100%;
+}
+
+.auth-form input,
+.todo-form input,
+.todo-form select,
+.category-filter {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #fff;
+  color: #111827;
+  padding: 0.72rem 0.9rem;
+}
+
+.auth-card h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.auth-card p {
+  margin-bottom: 1rem;
+}
+
+.auth-form button,
+.todo-form button,
+.logout-btn,
+.delete-btn {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  padding: 0.68rem 0.95rem;
+}
+
+.auth-form button,
+.todo-form button {
+  color: #fff;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+}
+
+.switch-auth a {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.form-error {
+  margin: 0;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.todo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.todo-header h1,
+.auth-card h1 {
+  margin: 0;
+}
+
+.todo-header p,
+.auth-card p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.logout-btn {
+  color: #fff;
+  background: #111827;
+}
+
+.todo-form {
+  margin: 1rem 0;
+}
+
+.todo-form input {
+  flex: 1;
+}
+
+.todo-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  padding: 0.48rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filters .is-active {
+  border-color: #6366f1;
+  background: #6366f1;
+  color: #fff;
+}
+
+.todo-count {
+  color: #334155;
+  font-weight: 600;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+}
+
+.board-column {
+  min-height: 280px;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  padding: 0.75rem;
+  background: #f8fafc;
+}
+
+.board-column h3 {
+  margin: 0 0 0.6rem;
+  color: #1e3a8a;
+}
+
+.column-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.todo-card-item {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 0.6rem;
+  box-shadow: 0 4px 15px rgba(148, 163, 184, 0.2);
+}
+
+.todo-card-item p {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.delete-btn {
+  color: #fff;
+  background: #ef4444;
+}
+
+.empty-state {
+  margin: 1rem 0;
+  color: #64748b;
+}
+
+@media (max-width: 900px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+}
